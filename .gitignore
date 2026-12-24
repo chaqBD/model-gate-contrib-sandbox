@@ -1,6 +1,7 @@
 # Generated artifacts — reproducible via the scripts (seed=42 by default)
 data/*.csv
 results/*.csv
+results/bdp_gate_reports/
 
 # Python
 __pycache__/
